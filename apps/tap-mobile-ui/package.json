@@ -6,5 +6,5 @@
   "exports": { ".": "./src/native-header.tsx", "./styles.css": "./src/styles.css" },
   "peerDependencies": { "react": "^19.2.0" },
   "dependencies": { "@theaiplatform/miniapp-sdk": "0.19.0" },
-  "devDependencies": { "@types/react": "^19.2.0" }
+  "devDependencies": { "@types/react": "19.3.0" }
 }
