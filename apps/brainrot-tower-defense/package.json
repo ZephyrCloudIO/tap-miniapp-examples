@@ -40,14 +40,14 @@
   },
   "devDependencies": {
     "@module-federation/rsbuild-plugin": "2.8.1",
-    "@rsbuild/core": "^2.1.5",
-    "@rslib/core": "^0.23.2",
+    "@rsbuild/core": "2.2.5",
+    "@rslib/core": "0.23.2",
     "@rspack/core": "2.1.4",
     "@rstest/core": "0.11.5",
     "@rstest/playwright": "0.11.5",
-    "@types/node": "^24.13.2",
-    "ajv": "^8.20.0",
-    "playwright": "^1.61.0",
-    "typescript": "^6.0.3"
+    "@types/node": "24.13.4",
+    "ajv": "8.20.0",
+    "playwright": "1.63.0",
+    "typescript": "6.0.3"
   }
 }
